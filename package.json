@@ -20,6 +20,6 @@
     "google-auth-library": "^11.3.4",
     "helmet": "^8.0.0",
     "mssql": "^12.8.9",
-    "nodemailer": "^7.0.13"
+    "nodemailer": "^10.1.4"
   }
 }
